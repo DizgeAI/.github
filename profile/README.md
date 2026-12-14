@@ -3,11 +3,10 @@
   <img alt="Dizge — AI Solutions" src="banner-en-light.png">
 </picture>
 
-[dizgeai.com](https://dizgeai.com) · [@dizgeai](https://twitter.com/dizgeai) · Türkiye
 
 ---
 
-## 🇹🇷 Hakkımızda
+## TR Hakkımızda
 
 **Dizge**, Çukurova Teknokent’te doğan, yapay zekâ odaklı bir teknoloji ve Ar-Ge şirketidir.
 
@@ -17,7 +16,7 @@ Bir yandan kendi yapay zekâ ürünlerimizi geliştirirken, diğer yandan kuruml
 
 **Amacımız, akademik araştırma ile gerçek dünya ihtiyaçları arasındaki mesafeyi kısaltmak; yapay zekâyı çalışan, ölçülebilir ve sürdürülebilir çözümlere dönüştürmek.**
 
-## 🇬🇧 About
+## EN About
 
 **Dizge** is an AI-focused technology and R&D company born at Çukurova Teknokent.
 
@@ -27,19 +26,6 @@ While building our own AI products, we also design tailor-made solutions for org
 
 **Our goal is to close the gap between academic research and real-world needs, and to turn AI into solutions that work, can be measured and last.**
 
-## Focus areas
-
-- Artificial intelligence
-- Computer vision
-- Deep learning
-
-## Repositories
-
-Our public repositories will appear here as we open-source parts of our work. Stay tuned.
-
-## Contact
-
-Website: [dizgeai.com](https://dizgeai.com)
 
 ---
 
